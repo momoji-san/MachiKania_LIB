@@ -1,2 +1,2 @@
 # MachiKania_LIB
-MachiKania Class library
+Class library for MachiKania.
